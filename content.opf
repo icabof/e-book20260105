@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="3.0" unique-identifier="bookid" xml:lang="zh-TW" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta name="generator" content="Adobe InDesign 21.1"/>
+    <meta name="cover" content="x1.jpg"/>
+    <dc:title>空 間隙</dc:title>
+    <dc:creator>王昱涵</dc:creator>
+    <dc:publisher>王昱涵</dc:publisher>
+    <dc:date>2026-01-05T14:51:55Z</dc:date>
+    <dc:language>zh-TW</dc:language>
+    <meta property="dcterms:modified">2026-01-05T23:22:29Z</meta>
+    <dc:identifier id="bookid">urn:uuid:582e523b-b616-4cc5-af62-5616271d8cab</dc:identifier>
+    <meta name="Sigil version" content="2.6.2"/>
+  </metadata>
+  <manifest>
+    <item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203" href="20251203.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-1" href="20251203-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-2" href="20251203-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-3" href="20251203-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-4" href="20251203-4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-5" href="20251203-5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-6" href="20251203-6.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-7" href="20251203-7.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-8" href="20251203-8.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-9" href="20251203-9.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-10" href="20251203-10.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-11" href="20251203-11.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-12" href="20251203-12.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-13" href="20251203-13.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-14" href="20251203-14.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-15" href="20251203-15.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-16" href="20251203-16.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-17" href="20251203-17.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-18" href="20251203-18.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-19" href="20251203-19.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-20" href="20251203-20.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-21" href="20251203-21.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-22" href="20251203-22.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-23" href="20251203-23.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-24" href="20251203-24.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-25" href="20251203-25.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-26" href="20251203-26.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-27" href="20251203-27.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-28" href="20251203-28.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-29" href="20251203-29.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-30" href="20251203-30.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-31" href="20251203-31.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-32" href="20251203-32.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-33" href="20251203-33.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-34" href="20251203-34.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-35" href="20251203-35.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-36" href="20251203-36.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-37" href="20251203-37.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-38" href="20251203-38.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-39" href="20251203-39.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-40" href="20251203-40.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-41" href="20251203-41.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x20251203-42" href="20251203-42.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="toc" href="toc.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="idGeneratedStyles.css" href="css/idGeneratedStyles.css" media-type="text/css"/>
+    <item id="x1.jpg" href="image/1.jpg" media-type="image/jpeg" properties="cover-image"/>
+  </manifest>
+  <spine toc="ncx" page-progression-direction="rtl">
+    <itemref idref="cover" linear="yes"/>
+    <itemref idref="x20251203"/>
+    <itemref idref="x20251203-1"/>
+    <itemref idref="x20251203-2"/>
+    <itemref idref="x20251203-3"/>
+    <itemref idref="x20251203-4"/>
+    <itemref idref="x20251203-5"/>
+    <itemref idref="x20251203-6"/>
+    <itemref idref="x20251203-7"/>
+    <itemref idref="x20251203-8"/>
+    <itemref idref="x20251203-9"/>
+    <itemref idref="x20251203-10"/>
+    <itemref idref="x20251203-11"/>
+    <itemref idref="x20251203-12"/>
+    <itemref idref="x20251203-13"/>
+    <itemref idref="x20251203-14"/>
+    <itemref idref="x20251203-15"/>
+    <itemref idref="x20251203-16"/>
+    <itemref idref="x20251203-17"/>
+    <itemref idref="x20251203-18"/>
+    <itemref idref="x20251203-19"/>
+    <itemref idref="x20251203-20"/>
+    <itemref idref="x20251203-21"/>
+    <itemref idref="x20251203-22"/>
+    <itemref idref="x20251203-23"/>
+    <itemref idref="x20251203-24"/>
+    <itemref idref="x20251203-25"/>
+    <itemref idref="x20251203-26"/>
+    <itemref idref="x20251203-27"/>
+    <itemref idref="x20251203-28"/>
+    <itemref idref="x20251203-29"/>
+    <itemref idref="x20251203-30"/>
+    <itemref idref="x20251203-31"/>
+    <itemref idref="x20251203-32"/>
+    <itemref idref="x20251203-33"/>
+    <itemref idref="x20251203-34"/>
+    <itemref idref="x20251203-35"/>
+    <itemref idref="x20251203-36"/>
+    <itemref idref="x20251203-37"/>
+    <itemref idref="x20251203-38"/>
+    <itemref idref="x20251203-39"/>
+    <itemref idref="x20251203-40"/>
+    <itemref idref="x20251203-41"/>
+    <itemref idref="x20251203-42"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="Cover" href="cover.xhtml"/>
+    <reference type="toc" title="Table of Contents" href="20251203.xhtml#_idContainer000"/>
+  </guide>
+</package>
